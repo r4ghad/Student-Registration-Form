@@ -1,0 +1,11 @@
+D:\StudentRegistrationForm\StudentRegistrationForm\bin\Debug\StudentRegistrationForm.exe.config
+D:\StudentRegistrationForm\StudentRegistrationForm\bin\Debug\StudentRegistrationForm.exe
+D:\StudentRegistrationForm\StudentRegistrationForm\bin\Debug\StudentRegistrationForm.pdb
+D:\StudentRegistrationForm\StudentRegistrationForm\obj\Debug\StudentRegistrationForm.csproj.AssemblyReference.cache
+D:\StudentRegistrationForm\StudentRegistrationForm\obj\Debug\StudentRegistrationForm.csproj.SuggestedBindingRedirects.cache
+D:\StudentRegistrationForm\StudentRegistrationForm\obj\Debug\StudentRegistrationForm.frmRegistration.resources
+D:\StudentRegistrationForm\StudentRegistrationForm\obj\Debug\StudentRegistrationForm.Properties.Resources.resources
+D:\StudentRegistrationForm\StudentRegistrationForm\obj\Debug\StudentRegistrationForm.csproj.GenerateResource.cache
+D:\StudentRegistrationForm\StudentRegistrationForm\obj\Debug\StudentRegistrationForm.csproj.CoreCompileInputs.cache
+D:\StudentRegistrationForm\StudentRegistrationForm\obj\Debug\StudentRegistrationForm.exe
+D:\StudentRegistrationForm\StudentRegistrationForm\obj\Debug\StudentRegistrationForm.pdb
